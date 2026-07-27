@@ -1,0 +1,11 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <circle cx="1020" cy="120" r="180" fill="#DBEAFE"/>
+  <circle cx="190" cy="520" r="220" fill="#CCFBF1"/>
+  <rect x="80" y="80" width="1040" height="470" rx="40" fill="white" stroke="#E2E8F0"/>
+  <text x="140" y="190" fill="#0F172A" font-family="Sora, Arial, sans-serif" font-size="56" font-weight="700">Digital DK</text>
+  <text x="140" y="275" fill="#2563EB" font-family="Sora, Arial, sans-serif" font-size="42" font-weight="700">Free AI Marketing Consultation</text>
+  <text x="140" y="350" fill="#475569" font-family="Manrope, Arial, sans-serif" font-size="28">Get a personalized plan to generate more leads and sales.</text>
+  <rect x="140" y="410" width="330" height="76" rx="38" fill="#2563EB"/>
+  <text x="188" y="460" fill="white" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="700">Book Free Consultation</text>
+</svg>
